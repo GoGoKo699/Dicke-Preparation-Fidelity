@@ -193,3 +193,7 @@ Builds on M01, M09, M25. [Chain argument](../science/chain.md)
 Combine the sharp sublinear-depth product benchmark with the all-depth order on a line. Explain why a limit on register width or global conditioning could change the conclusion.
 
 Builds on M22, M24, M28, M29. [Model](../science/README.md)
+
+### Applying M30 to two holes
+
+Use equations (1.16) and (2.13) of [Aulbach’s 2011 thesis](https://arxiv.org/pdf/1110.5200v1) to normalize the pair vector and recover the squared product overlap from its logarithmic measure. In [the two-click comparison](../science/two-click-comparison.md), count pairs within either sign class at eight sites. Which signal paths in this preparation can cross the entire grid before the state is returned?

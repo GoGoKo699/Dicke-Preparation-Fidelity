@@ -31,3 +31,7 @@ The first statement has relative accuracy even for vanishing overlap. The second
 ## Independence after conditioning
 
 Fix the common coins first. For output blocks whose pairwise distances exceed $`2d`$, their joint reduced state is a tensor product. To see this, trace out everything outside their backward cones. Trace-preserving operations there disappear. The remaining cones never share an input or an operation, so independent initial registers suffice. Shared classical coins can make the unconditional reduced state correlated, but the target overlap is linear. Every upper bound proved with the coins fixed survives averaging.
+
+## Comparing preparation resources
+
+For two holes, [the optical comparison](two-click-comparison.md) scores every record but changes which sites may influence each other.

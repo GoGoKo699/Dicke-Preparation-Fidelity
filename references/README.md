@@ -9,3 +9,7 @@ These bounds count causal rounds. [Bärtschi and Eidenbenz](https://arxiv.org/ab
 [Dicke Source Memory](https://github.com/GoGoKo699/Dicke-Source-Memory/blob/6cdad24863b6733941ca5679e31570594bc405e0/science/result.md) studies sequential emission with a memory cap. [Dicke Heralding Limit](https://github.com/GoGoKo699/Dicke-Heralding-Limit/tree/a52784bb40e6e58063575013b56509320a3f939c) optimizes the probability of a particular accepted optical outcome. Our limits concern deterministic output with no cap on local memory and no global conditioning.
 
 See the [bibliography](bibliography.md) for source details.
+
+## Two clicks with every outcome retained
+
+[Thiel and colleagues](https://arxiv.org/abs/quant-ph/0703137v2) use multiphoton detection to erase emitter identities. [Yuan and Zhang](https://arxiv.org/abs/2505.15413v1) study deterministic circuit synthesis. The [comparison here](../science/two-click-comparison.md) uses the same unconditional overlap for both preparation models while allowing a global optical mode only in the fluorescence experiment.

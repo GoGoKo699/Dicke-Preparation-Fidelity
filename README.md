@@ -22,6 +22,10 @@ A protocol can generate large Dicke blocks by sending quantum registers outward 
 
 Depth counts rounds of nearest-neighbor communication. Local computation and finite message dimension are unrestricted, the sites start independent given shared random coins, and the preparation is unconditional. The [model](science/README.md) specifies the costs.
 
+## Two holes with a global detector
+
+When every two-click record counts, a fixed optical network achieves limiting squared fidelity **1/2**, above the local sublinear-depth limit of about 0.271. The [comparison](science/two-click-comparison.md) explains the resource difference. [Dicke-Heralding-Limit](https://github.com/GoGoKo699/Dicke-Heralding-Limit) proves that adapting the second interferometer cannot increase this limit along powers of two.
+
 ## Read and reproduce
 
 - [Leading constant](science/strips.md) and [the chain crossover](science/chain.md)

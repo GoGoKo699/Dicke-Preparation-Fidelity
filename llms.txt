@@ -3,3 +3,5 @@
 Can local preparation beat independent spins? README.md states the two asymptotic answers. science/README.md fixes the round model, conditioning and squared-fidelity convention.
 For arbitrary weights at sublinear depth read science/strips.md. It separates the diverging minority count from fixed weight. For fixed density on a line at every depth read science/chain.md. The routing protocol permits unbounded finite local registers.
 For a guided route use learning/README.md. For exact preparation and nonlocal access comparisons use references/README.md and references/bibliography.md. For checks use verification/README.md and verification/check.py.
+
+Two clicks with no rejected records: science/two-click-comparison.md and verification/check_mean_fidelity.py. The limit compares global balanced optics with bounded-speed local preparation.
