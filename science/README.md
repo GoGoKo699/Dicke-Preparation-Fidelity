@@ -9,6 +9,12 @@ For $`0\le k\le n`$ define
 
 where the weight counts the ones. We maximize the overlap $`\langle D_n^k|\rho|D_n^k\rangle`$ of the unconditional output. Throughout, fidelity to a pure target is this **squared** quantity.
 
+## One qubit per edge is enough
+
+Sending the farthest outputs first prepares an exact Dicke state in floor(n/2) rounds on a line with one qubit per directed edge per round and preserves the entire near-threshold fidelity law.
+
+[Read the argument](one-wire.md) · [Check the example](../verification/check_one_wire.py)
+
 ## Communication model
 
 Take an open rectangular lattice of $`n`$ sites, including a line as a special case. Write $`L`$ for its longest side, in sites. Conditional on any common random seed, sites start in a product state. Within a site finite ancillas, local computations and measurements are free. A round allows each site to send finite-dimensional registers one hop along incident edges, in parallel. New arrivals can influence outbound messages in the next round. Classical information has the same speed limit. At the end each site returns one qubit. Discarding other systems is allowed. No conditioning the output on success, prior entanglement between sites or external broadcast of intermediate results is allowed.
