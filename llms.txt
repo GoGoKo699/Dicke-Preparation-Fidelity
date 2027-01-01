@@ -5,3 +5,6 @@ For arbitrary weights at sublinear depth read science/strips.md. It separates th
 For a guided route use learning/README.md. For exact preparation and nonlocal access comparisons use references/README.md and references/bibliography.md. For checks use verification/README.md and verification/check.py.
 
 Two clicks with no rejected records: science/two-click-comparison.md and verification/check_mean_fidelity.py. The limit compares global balanced optics with bounded-speed local preparation.
+
+Sending the farthest outputs first prepares an exact Dicke state in floor(n/2) rounds on a line with one qubit per directed edge per round and preserves the entire near-threshold fidelity law.
+https://github.com/GoGoKo699/Dicke-Preparation-Fidelity/blob/main/science/one-wire.md

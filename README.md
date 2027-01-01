@@ -10,6 +10,14 @@ A Dicke state spreads exactly $`k`$ excitations coherently over $`n`$ sites. An 
 
 The weight may vary arbitrarily. At half filling the benchmark is about $`\sqrt{2/(\pi n)}`$. With one excitation it tends to $`1/e`$. In either case, a growing number of local rounds can fail to improve even the prefactor.
 
+## One qubit per edge is enough
+
+Sending the farthest outputs first prepares an exact Dicke state in floor(n/2) rounds on a line with one qubit per directed edge per round and preserves the entire near-threshold fidelity law.
+
+[Read the argument](science/one-wire.md) · [Check the example](verification/check_one_wire.py)
+
+Run `python3 verification/check_one_wire.py` from the repository root.
+
 ## What changes near the middle of a chain?
 
 On a line, at a density bounded away from zero and one, the optimum at **any depth** is of order
